@@ -1,0 +1,15 @@
+{
+    "name": "test-kledo/solution",
+    "description": "Kledo invoice transformation solution",
+    "require": {
+        "php": ">=7.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5"
+    },
+    "autoload": {
+        "classmap": [
+            "solution.class.php"
+        ]
+    }
+}

@@ -1,0 +1,112 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "code": "BjJ6FqnKLJBz4LT",
+      "version": 1,
+      "base_price": 10000,
+      "description": "Pena - Hitam"
+    },
+    {
+      "id": 2,
+      "code": "BjJ6FqnKLJBz6DR",
+      "name": "Pensil",
+      "price": 5000,
+      "variant": null,
+      "version": 2
+    },
+    {
+      "id": 3,
+      "code": "BjJ6FqnKLJBzx5D",
+      "name": "Penggaris",
+      "price": 8000,
+      "variant": "Besi",
+      "version": 2
+    },
+    {
+      "id": 4,
+      "code": "BjJ6FqnKLJBzuc4",
+      "version": 1,
+      "base_price": 4000,
+      "description": "Penghapus Pensil"
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "code": "Jpifpryj68UhtQ1",
+      "name": "Luna",
+      "email": "luna@example.com"
+    },
+    {
+      "id": 2,
+      "code": "Jpifpryj68Uhhft",
+      "name": "Sophia",
+      "email": "sophia@example.com"
+    },
+    {
+      "id": 3,
+      "code": "Jpifpryj68Uhw4S",
+      "name": "Alice",
+      "email": "alice@example.com"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "code": "YVi2ZscEu9js5q7",
+      "customer_id": 1,
+      "transaction_date": "2026-01-01"
+    },
+    {
+      "id": 2,
+      "code": "YVi2ZscEu9js6f9",
+      "customer_id": 2,
+      "transaction_date": "2026-01-02"
+    },
+    {
+      "id": 3,
+      "code": "YVi2ZscEu9js2c7",
+      "customer_id": 3,
+      "transaction_date": "2026-01-03"
+    }
+  ],
+  "transaction_items": [
+    {
+      "id": 1,
+      "price": 9000,
+      "item_id": 1,
+      "quantity": 1,
+      "transaction_id": 1
+    },
+    {
+      "id": 2,
+      "price": null,
+      "item_id": 4,
+      "quantity": 2,
+      "transaction_id": 1
+    },
+    {
+      "id": 3,
+      "price": 8000,
+      "item_id": 1,
+      "quantity": 3,
+      "transaction_id": 2
+    },
+    {
+      "id": 4,
+      "price": 4000,
+      "item_id": 4,
+      "quantity": 1,
+      "transaction_id": 3
+    },
+    {
+      "id": 5,
+      "price": 8000,
+      "item_id": 3,
+      "quantity": 1,
+      "transaction_id": 1
+    }
+  ],
+  "number": "YVi2ZscEu9js5q7"
+}
